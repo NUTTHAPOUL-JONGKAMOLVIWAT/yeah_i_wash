@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "399117626133",
+    "project_id": "yeah-i-washes",
+    "storage_bucket": "yeah-i-washes.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:399117626133:android:c408a97f4e0f10c0ed171c",
+        "android_client_info": {
+          "package_name": "com.example.yeah_i_wash"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDwq3TwmvnXg-NOe2K9WpD8Z7nAEuWslPo"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

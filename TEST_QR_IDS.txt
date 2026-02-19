@@ -1,0 +1,41 @@
+== TEST CUSTOMER QR CODES ==
+
+After running add_test_customers.sql on Supabase, use these User IDs for QR code testing:
+
+1️⃣ John Doe
+   ID: 550e8400-e29b-41d4-a716-446655440001
+   Points: 100
+   Branch: เชียงราย - เซ็นทรัลพลาซ่า
+
+2️⃣ Jane Smith
+   ID: 550e8400-e29b-41d4-a716-446655440002
+   Points: 250
+   Branch: เชียงราย - บิ๊กซี
+
+3️⃣ Bob Wilson
+   ID: 550e8400-e29b-41d4-a716-446655440003
+   Points: 150
+   Branch: เชียงใหม่ - เซ็นทรัลฟามวิลล์
+
+4️⃣ Sarah Johnson
+   ID: 550e8400-e29b-41d4-a716-446655440004
+   Points: 300
+   Branch: เชียงใหม่ - บิ๊กซี
+
+5️⃣ Mike Brown
+   ID: 550e8400-e29b-41d4-a716-446655440005
+   Points: 200
+   Branch: เชียงราย - เซ็นทรัลพลาซ่า
+
+==============================
+
+HOW TO TEST:
+1. Run add_test_customers.sql on Supabase SQL Editor
+2. Generate QR codes with above IDs (e.g., use https://www.qr-code-generator.com)
+3. Scan QR codes in the app Scan QR Page
+
+EXPECTED RESULT:
+✅ QR scanner detects user
+✅ Shows customer name and points
+✅ Opens Service Recording page
+✅ Admin can record service and deduct points
